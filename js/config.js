@@ -21,9 +21,9 @@ const CONFIG = {
      visitors it is not configured, instead of pretending to send.
      ------------------------------------------------------------------------ */
   emailjs: {
-    serviceId:  "",
-    templateId: "",
-    publicKey:  ""   // EmailJS public keys are designed to be public
+    serviceId:  "service_hawpl4c",
+    templateId: "template_v0t5ad6",
+    publicKey:  "3uJwGIxPysERqtMsD"   // EmailJS public keys are designed to be public
   },
 
 
